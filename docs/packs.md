@@ -1,6 +1,6 @@
 # Packs
 
-Four packs are generated, each read from git at a pinned commit and each keeping its own artwork licence.
+Five packs are generated, each read from git at a pinned commit and each keeping its own artwork licence.
 
 ## The pinned packs
 
@@ -10,8 +10,9 @@ Four packs are generated, each read from git at a pinned commit and each keeping
 | `flag` | `ichava/icon-sets-flag` | `5acfe40c` | `4x3`, `1x1` | 542 | MIT |
 | `twemoji` | `ichava/icon-sets-twemoji` | `b0d686fb` | `twemoji` | 3,435 | CC-BY-4.0 |
 | `openmoji` | `ichava/icon-sets-openmoji` | `4c06bb6e` | `openmoji-color`, `openmoji-black` | 8,568 | CC-BY-SA-4.0 |
+| `healthicons` | `ichava/icon-sets-healthicons` | `b3b36f4f` | `outline`, `filled`, `outline-24px`, `filled-24px` | 2,128 | CC0-1.0 |
 
-Counts are measured at those commits on 2026-11-05: 18,802 icons in all. `packs.json` holds the full SHAs.
+Counts are measured at those commits on 2026-11-05 (Health Icons on 2026-11-30): 20,930 icons in all. `packs.json` holds the full SHAs.
 
 - **`twemoji` is Twemoji only**, as `icon-sets-twemoji` itself is since icon-sets-twemoji#99, which
   moved the two OpenMoji sets to `icon-sets-openmoji`.
@@ -30,6 +31,7 @@ default. Emoji sets nest one category directory deep, which is not part of the n
 | `flag` `1x1/ke.svg` | `IconKe1x1` |
 | `twemoji` `twemoji/smileys-emotion/grinning-face.svg` | `IconGrinningFace` |
 | `openmoji` `openmoji-black/travel-places/rainbow.svg` | `IconRainbowOpenmojiBlack` |
+| `healthicons` `outline-24px/blood/blood-a-n.svg` | `IconBloodANOutline24px` |
 
 ```tsx
 import { IconKe } from '@ichava/js-icon-components/react/flag';

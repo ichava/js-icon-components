@@ -53,7 +53,7 @@ npm install \
   https://github.com/ichava/js-icon-components/releases/download/v0.1.0/ichava-js-icon-components-flag-0.1.0.tgz
 ```
 
-The per-pack tarballs are `tabler`, `flag`, `twemoji` and `openmoji`.
+The per-pack tarballs are `tabler`, `flag`, `twemoji`, `openmoji` and `healthicons`.
 
 ```ts
 import { IconMug } from '@ichava/js-icon-components-tabler/react/tabler';
@@ -105,7 +105,7 @@ which is final and never moves, or a commit SHA.
 | `ICHAVA_ICONS_SKIP_BUILD=1` | `"skipBuild": true` | builds nothing |
 | `ICHAVA_ICONS_INSTALL=tarball` | `"install": "tarball"` | refuses the git build and names the release tarball |
 
-Packs are `tabler`, `flag`, `twemoji` and `openmoji`. Flavours are named by their subpath: `react`,
+Packs are `tabler`, `flag`, `twemoji`, `openmoji` and `healthicons`. Flavours are named by their subpath: `react`,
 `vue`, `svelte`, `wc`, `react-native`, `angular`, `solid`, `preact`, `astro`, `qwik`, `ember` and
 `elm` (the registry ids `webcomponent` and `reactNative` work too). The asset exports go in the same
 list, by registry id: `css-mask`, `data-uri`, `flutter` and `swiftui`. The ichava icon ecosystem is

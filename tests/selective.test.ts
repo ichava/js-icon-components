@@ -57,7 +57,7 @@ describe('selection', () => {
   });
 
   it('refuses an unknown pack or flavour, naming the variable and the valid names', () => {
-    expect(() => parseSelection({ packs: 'tabler,metronic' }, IDS)).toThrow(/ICHAVA_ICONS_PACKS: unknown pack "metronic"\. The packs are tabler, flag, twemoji, openmoji/);
+    expect(() => parseSelection({ packs: 'tabler,metronic' }, IDS)).toThrow(/ICHAVA_ICONS_PACKS: unknown pack "metronic"\. The packs are tabler, flag, twemoji, openmoji, healthicons/);
     expect(() => parseSelection({ flavours: 'jquery' }, IDS)).toThrow(/ICHAVA_ICONS_FLAVOURS: unknown flavour "jquery"\. The flavours are react, vue, svelte, wc,/);
   });
 
@@ -71,7 +71,7 @@ describe('a selective build (flag, react)', () => {
   it('records what it built and what it left out', () => {
     expect(manifest.packs.map((p) => p.id)).toEqual(['flag']);
     expect(manifest.flavours).toEqual(['react']);
-    expect(manifest.unbuilt).toEqual({ packs: ['tabler', 'twemoji', 'openmoji'], flavours: ALL_FLAVOURS.filter((f) => f !== 'react'), assets: [...ASSET_TARGETS] });
+    expect(manifest.unbuilt).toEqual({ packs: ['tabler', 'twemoji', 'openmoji', 'healthicons'], flavours: ALL_FLAVOURS.filter((f) => f !== 'react'), assets: [...ASSET_TARGETS] });
     expect(manifest.assets).toEqual([]);
   });
 
