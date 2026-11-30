@@ -8,6 +8,10 @@ All notable changes to `@ichava/js-icon-components` follow [Keep a Changelog](ht
 
 - **The Solid flavour runs on Solid 2, and no longer on Solid 1.** solid-js 2.0 moved the DOM renderer to `@solidjs/web` and replaced `mergeProps` and `splitProps` with `merge` and `omit`, so the template could not build against it (Dependabot's #27 failed typecheck, test and lint). The peers are now `solid-js` and `@solidjs/web` ^2.0.4 (2.0.4 is the first `@solidjs/web` accepts). The rendered markup is the same apart from Solid's own formatting: `class` comes last, without a trailing space. A Solid 1 project stays on 0.1.0. `tests/solid.test.ts` renders on the server and the client as before; Solid 2 batches signal writes, so the reactive check flushes before it reads.
 
+### Added
+
+- **Health Icons, the fifth pack** (`healthicons`, from `ichava/icon-sets-healthicons` at `b3b36f4`): 2,128 icons in four sets (`outline`, `filled`, `outline-24px`, `filled-24px`), every flavour and export, CC0-1.0. All 2,128 pass the SVG policy unchanged, no export name collides, and they carry no element ids. Its release tarball is `ichava-js-icon-components-healthicons-<version>.tgz`.
+
 ## [0.1.0] - 2026-11-13
 
 First release.

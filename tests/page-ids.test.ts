@@ -57,7 +57,7 @@ describe('ids across every pinned pack', () => {
   const all = packs().map((p) => [p.id, readPack(p, ROOT)] as const);
 
   it('read every pack', () => {
-    expect(all.map(([id]) => id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji']);
+    expect(all.map(([id]) => id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji', 'healthicons']);
   });
 
   it.each(all)('%s: no id is used by two icons, and every id carries its icon\'s prefix', (_id, icons) => {
@@ -73,9 +73,10 @@ describe('ids across every pinned pack', () => {
         owner.set(id, data.id);
       }
     }
-    // Measured 2026-11-04 at the pinned refs: tabler 0, flag 1,155, twemoji 14, openmoji 26,314.
-    expect(seen).toBeGreaterThanOrEqual({ tabler: 0, flag: 1100, twemoji: 14, openmoji: 26000 }[_id] as number);
-    if (_id === 'tabler') expect(seen).toBe(0);
+    // Measured 2026-11-04 at the pinned refs: tabler 0, flag 1,155, twemoji 14, openmoji 26,314;
+    // healthicons 0 (2026-11-30, at b3b36f4).
+    expect(seen).toBeGreaterThanOrEqual({ tabler: 0, flag: 1100, twemoji: 14, openmoji: 26000, healthicons: 0 }[_id] as number);
+    if (_id === 'tabler' || _id === 'healthicons') expect(seen).toBe(0);
   });
 
   it.each(all)('%s: prefixing breaks no reference that resolved before', (id, icons) => {

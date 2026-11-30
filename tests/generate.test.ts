@@ -29,15 +29,15 @@ function inputCount(pack: PackConfig): number {
 }
 
 /** Measured 2026-11-04 at the pinned refs. A ref bump that changes a count updates this table. */
-const MEASURED: Record<string, number> = { tabler: 6257, flag: 542, twemoji: 3435, openmoji: 8568 };
+const MEASURED: Record<string, number> = { tabler: 6257, flag: 542, twemoji: 3435, openmoji: 8568, healthicons: 2128 };
 
 const PACKS = packs();
 const rows = PACKS.map((p) => [p.id, p] as const);
 
 describe('generation', () => {
-  it('generates the four pinned packs, and none of the private ones', () => {
-    expect(PACKS.map((p) => p.id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji']);
-    expect(manifest.packs.map((p) => p.id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji']);
+  it('generates the five pinned packs, and none of the private ones', () => {
+    expect(PACKS.map((p) => p.id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji', 'healthicons']);
+    expect(manifest.packs.map((p) => p.id)).toEqual(['tabler', 'flag', 'twemoji', 'openmoji', 'healthicons']);
     for (const p of PACKS) expect(p.repository).not.toMatch(/icon-sets-(bundled|metronic)/);
   });
 

@@ -9,7 +9,7 @@ tests.
 
 > Icon components for twelve frameworks, plus CSS mask, data URI, Flutter and SwiftUI exports, generated from Ichava icon packs pinned at a git commit.
 
-Four packs: Tabler, flags, Twemoji and OpenMoji, 18,802 icons in all.
+Five packs: Tabler, flags, Twemoji, OpenMoji and Health Icons, 20,930 icons in all.
 
 Node 24 or newer to install. The framework is an optional peer, for the flavour you use: React 18+, Vue 3.4+, Svelte 5, `react-native-svg` 15+, Angular 20+, SolidJS 1.8+, Preact 10.19+, Astro 5+, Qwik 1.5+ or Ember 6.3+. Elm and the exports need none.
 
@@ -199,7 +199,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). This proj
 ## License
 
 MIT. See [LICENSE](LICENSE). That covers the generator and templates, not the artwork: each pack
-keeps its own licence. Tabler Icons and flag-icons are MIT, Twemoji is CC-BY 4.0 and OpenMoji is
-CC-BY-SA 4.0. Each pack's `ATTRIBUTION.md`, and its licence text where the pack carries one, is
+keeps its own licence. Tabler Icons and flag-icons are MIT, Twemoji is CC-BY 4.0, OpenMoji is
+CC-BY-SA 4.0 and Health Icons is CC0 1.0 (public domain). Each pack's `ATTRIBUTION.md`, and its licence text where the pack carries one, is
 copied from the pinned commit to `dist/<flavour>/<pack>/` and `dist/assets/<pack>/`, and into every
 zip.
