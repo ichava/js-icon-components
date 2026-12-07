@@ -108,7 +108,7 @@ jobs:
       - name: Generate SBOM
         id: sbom
         continue-on-error: true
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           format: cyclonedx-json
           output-file: js-icon-components.cdx.json
@@ -122,7 +122,7 @@ jobs:
         id: sbom_retry
         if: steps.sbom.outcome == 'failure'
         continue-on-error: true
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           format: cyclonedx-json
           output-file: js-icon-components.cdx.json
@@ -223,7 +223,7 @@ jobs:
         run: node scripts/check-release-name.mjs release "$TAG"
 
       - name: Publish
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           # That tag's release, created or updated in place. A re-run replaces its
           # tarballs rather than adding a second copy.
